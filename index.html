@@ -52,12 +52,22 @@ header .brand {
     text-decoration: none;
 }
 
-.knot-badge {
+.vendor-badges {
     position: absolute;
     top: 25px;
     left: 50%;
     transform: translateX(-50%);
-    text-align: center;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+}
+
+.knot-badge img,
+.zola-vendor-badge img {
+    width: 135px;
+    height: auto;
+    display: block;
 }
 
 .knot-badge img {
@@ -444,12 +454,22 @@ footer {
             <a href="#reviews">Reviews</a>
         </nav>
 
-        <a class="knot-badge"
-        target="_blank"
-        href="https://www.theknot.com/marketplace/redirect-2111315?utm_source=vendor_website&utm_medium=banner&utm_term=1dc9f783-d5be-4119-949f-af69b867d503&utm_campaign=vendor_badge_assets">
-            <img alt="As Seen on The Knot"
-                src="https://d13ns7kbjmbjip.cloudfront.net/For_Your_Website/TK-badge_AsSeen.png">
-        </a>
+        <div class="vendor-badges">
+            <a class="knot-badge"
+            target="_blank"
+            href="https://www.theknot.com/marketplace/redirect-2111315?utm_source=vendor_website&utm_medium=banner&utm_term=1dc9f783-d5be-4119-949f-af69b867d503&utm_campaign=vendor_badge_assets">
+                <img alt="As Seen on The Knot"
+                    src="https://d13ns7kbjmbjip.cloudfront.net/For_Your_Website/TK-badge_AsSeen.png">
+            </a>
+
+            <div class="zola-vendor-badge">
+                <a target="_blank"
+                href="https://www.zola.com/wedding-vendors/wedding-bands-djs/a-touch-of-elegance?utm_source=vendor&utm_medium=various&utm_content=badge">
+                    <img alt="Featured on Zola"
+                        src="https://d1tntvpcrzvon2.cloudfront.net/static-assets/images/badges/featured_on_zola_v3.png">
+                </a>
+            </div>
+        </div>
     </header>
 
     <main>
